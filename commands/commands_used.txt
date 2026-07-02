@@ -1,0 +1,27 @@
+# Task 1 - Basic Network Scanning with Nmap
+
+sudo apt update
+sudo apt install nmap
+
+nmap --version
+
+ip addr
+
+nmap 10.0.2.15
+
+sudo apt install openssh-server
+
+sudo systemctl start ssh
+
+sudo systemctl status ssh
+
+nmap 10.0.2.15
+
+nmap -sV 10.0.2.15
+
+nmap -sV 10.0.2.15 > nmap_scan_results.txt
+
+cat nmap_scan_results.txt
+
+nmap -A 10.0.2.15
+
